@@ -1,0 +1,6 @@
+{
+  "name": "Airways Aviation Academy — Digital Gateway",
+  "description": "Official digital gateway for Airways Aviation Academy, Hyderabad. Access our website, student registration form, Instagram page, and WhatsApp community channel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
